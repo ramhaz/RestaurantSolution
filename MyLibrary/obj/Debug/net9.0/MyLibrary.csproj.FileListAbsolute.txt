@@ -1,0 +1,14 @@
+/Users/ramihassani/RestaurantSolution/MyLibrary/bin/Debug/net9.0/MyLibrary.deps.json
+/Users/ramihassani/RestaurantSolution/MyLibrary/bin/Debug/net9.0/MyLibrary.dll
+/Users/ramihassani/RestaurantSolution/MyLibrary/bin/Debug/net9.0/MyLibrary.pdb
+/Users/ramihassani/RestaurantSolution/MyLibrary/obj/Debug/net9.0/MyLibrary.GeneratedMSBuildEditorConfig.editorconfig
+/Users/ramihassani/RestaurantSolution/MyLibrary/obj/Debug/net9.0/MyLibrary.AssemblyInfoInputs.cache
+/Users/ramihassani/RestaurantSolution/MyLibrary/obj/Debug/net9.0/MyLibrary.AssemblyInfo.cs
+/Users/ramihassani/RestaurantSolution/MyLibrary/obj/Debug/net9.0/MyLibrary.csproj.CoreCompileInputs.cache
+/Users/ramihassani/RestaurantSolution/MyLibrary/obj/Debug/net9.0/MyLibrary.dll
+/Users/ramihassani/RestaurantSolution/MyLibrary/obj/Debug/net9.0/refint/MyLibrary.dll
+/Users/ramihassani/RestaurantSolution/MyLibrary/obj/Debug/net9.0/MyLibrary.pdb
+/Users/ramihassani/RestaurantSolution/MyLibrary/obj/Debug/net9.0/ref/MyLibrary.dll
+/Users/ramihassani/RestaurantSolution/MyLibrary/bin/Debug/net9.0/MyLibrary.runtimeconfig.json
+/Users/ramihassani/RestaurantSolution/MyLibrary/obj/Debug/net9.0/MyLibrary.csproj.AssemblyReference.cache
+/Users/ramihassani/RestaurantSolution/MyLibrary/obj/Debug/net9.0/MyLibrary.genruntimeconfig.cache

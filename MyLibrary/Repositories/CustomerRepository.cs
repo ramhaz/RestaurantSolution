@@ -7,24 +7,24 @@ public class CustomerRepository
     // Starting from 5 for demonstration purposes
     
     
-    private List<RestaurantMenuItem> _customer = new List<RestaurantMenuItem>();
+    private List<RestaurantMenuItemModel> _customer = new List<RestaurantMenuItemModel>();
     private static int nextId = 1;
     
     //dette er ejens liste af madvare hvilke kan blive tilføjet senere hen. 
    public CustomerRepository()
     {
         // tabels = orders ----- table = class1
-        _customer.Add(new RestaurantMenuItem() { Id = nextId++, Name = "dragonspice", Description = "shushi rolls 4 pieces", Price = 20, Stock = 30 });
-        _customer.Add(new RestaurantMenuItem() { Id = nextId++, Name = "multishushi", Description = "delecious rolls with 8 pieces of sushi", Price = 15, Stock = 25 });
+        _customer.Add(new RestaurantMenuItemModel() { Id = nextId++, Name = "dragonspice", Description = "shushi rolls 4 pieces", Price = 20, Stock = 30 });
+        _customer.Add(new RestaurantMenuItemModel() { Id = nextId++, Name = "multishushi", Description = "delecious rolls with 8 pieces of sushi", Price = 15, Stock = 25 });
     }
     
    
-   public List<RestaurantMenuItem> GetAllMenu()
+   public List<RestaurantMenuItemModel> GetAllMenu()
     {
         return _customer ;
     }
     
-   public RestaurantMenuItem? GetById(int id)
+   public RestaurantMenuItemModel? GetById(int id)
    {   
        
        var food = _customer.FirstOrDefault(o => o.Id == id);
@@ -33,7 +33,7 @@ public class CustomerRepository
    
    
     
-    public RestaurantMenuItem AddOrder(RestaurantMenuItem order)
+    public RestaurantMenuItemModel AddOrder(RestaurantMenuItemModel order)
     {
         if (order == null)
         {

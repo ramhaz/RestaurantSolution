@@ -1,6 +1,6 @@
 namespace MyLibrary.Model;
 
-public class Order
+public class OrderModel
 {
     public int Id { get; set; }
     public int TableNumber { get; set; }
@@ -8,7 +8,7 @@ public class Order
     public DateTime CreatedAt { get; set; }
 
     // ✅ List belongs here
-    public List<OrderLine> OrderLines { get; private set; } = new List<OrderLine>();
+    public List<OrderLineModel> OrderLines { get; private set; } = new List<OrderLineModel>();
 
     // Computed
     public int TotalPrice => OrderLines.Sum(line => line.LineTotal);
